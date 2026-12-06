@@ -1,0 +1,10 @@
+.venv/
+.env
+node_modules/
+.tools/
+projects/
+*.pyc
+__pycache__/
+raw/manifest.json
+styles/*.analysis.json
+styles/*.keyframe.jpg

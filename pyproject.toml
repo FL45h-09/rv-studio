@@ -1,0 +1,13 @@
+[project]
+name = "tue-video-studio"
+version = "0.1.0"
+description = "Python audio, transcription, style-analysis, and FFmpeg mastering pipeline for tue-video-studio"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "edge-tts>=7.0.0",
+    "faster-whisper>=1.1.0",
+    "numpy>=1.26.0",
+    "pillow>=10.4.0",
+    "piper-tts>=1.2.0",
+    "scenedetect[opencv]>=0.6.4",
+]

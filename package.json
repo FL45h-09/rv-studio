@@ -1,0 +1,16 @@
+{
+  "name": "tue-video-studio",
+  "version": "1.0.0",
+  "description": "Agentic motion-graphics video studio powered by HyperFrames, FFmpeg, faster-whisper, and Edge-TTS",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "hyperframes check",
+    "render": "hyperframes render"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "hyperframes": "latest",
+    "lucide": "^0.475.0"
+  }
+}

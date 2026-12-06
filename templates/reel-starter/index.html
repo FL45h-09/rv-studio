@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="stylesheet" href="assets/fonts.css" />
+    <link rel="stylesheet" href="assets/tue-base.css" />
+    <script src="assets/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="__DURATION__"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="bg-grid" class="bp-grid clip" data-start="0" data-duration="__DURATION__" data-track-index="0"></div>
+      <div id="grain" class="paper-grain clip" data-layout-ignore data-start="0" data-duration="__DURATION__" data-track-index="1"></div>
+      <div id="xhair-1" class="crosshair clip" data-layout-ignore data-start="0" data-duration="__DURATION__" data-track-index="2" style="top: 380px; left: 76px;">+</div>
+      <div id="xhair-2" class="crosshair clip" data-layout-ignore data-start="0" data-duration="__DURATION__" data-track-index="3" style="bottom: 375px; right: 115px;">+</div>
+
+      <!-- Header: Logo icon only (no text beside logo) -->
+      <div id="header" class="header clip" data-start="0" data-duration="__DURATION__" data-track-index="4">
+        <img src="assets/tue-logo.svg" alt="TUE" class="brand-logo" />
+        <div class="brief-pill">Research Brief</div>
+      </div>
+
+      <div id="camera" class="clip" data-start="0" data-duration="__DURATION__" data-track-index="5">
+        <!-- Beat 1 Archetype: kinetic-hook (no dark card) -->
+        <div id="frame-1" class="frame" style="top: 460px;">
+          <div class="eyebrow">HOOK EYEBROW</div>
+          <div class="headline headline-xl">Hook headline <span class="hl-italic">italic shock</span></div>
+          <div class="hook-pill">+₹14L HIDDEN COST</div>
+          <svg viewBox="0 0 888 200" fill="none" style="margin-top: 48px; width: 100%; height: 200px;">
+            <path class="draw-path" d="M20 160 C 240 20, 620 180, 868 40" stroke="#1D4ED8" stroke-width="26" stroke-linecap="round" opacity="0.88" />
+          </svg>
+        </div>
+
+        <!-- Beat 2 Archetype: svg-chart -->
+        <div id="frame-2" class="frame" style="opacity: 0; top: 430px;">
+          <div class="eyebrow">COST BREAKDOWN</div>
+          <div class="headline">Where <span class="hl-italic">7–12%</span> goes</div>
+          <div class="chart-wrap">
+            <div class="bar-item">
+              <div class="bar-meta"><span>Stamp Duty</span><span>5–7%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width: 75%;"></div></div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-meta"><span>GST (Under-Const.)</span><span>5%</span></div>
+              <div class="bar-track"><div class="bar-fill navy" style="width: 55%;"></div></div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-meta"><span>Registration</span><span>~1%</span></div>
+              <div class="bar-track"><div class="bar-fill green" style="width: 22%;"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 3 Archetype: cta-end (matching user screenshot content) -->
+        <div id="frame-3" class="frame" style="opacity: 0; top: 470px;">
+          <div class="eyebrow">NEXT STEP</div>
+          <div class="headline">Clear math. <span class="hl-italic">Zero surprises.</span></div>
+          <div class="end-cta-card">
+            <div class="end-col">
+              <svg class="end-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              <div>
+                <div class="end-title">SAVE THIS POST</div>
+                <div class="end-sub">FOR YOUR NEXT PROPERTY SEARCH.</div>
+              </div>
+            </div>
+            <div class="end-divider"></div>
+            <div class="end-col">
+              <svg class="end-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+              <div>
+                <div class="end-title">FOLLOW</div>
+                <div class="handle-pill">@theurbanestate</div>
+                <div class="end-sub">for more real estate insights.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="captions" class="caption-box clip" data-start="0" data-duration="__DURATION__" data-track-index="12">
+        <div id="caption-pill" class="caption-pill"></div>
+      </div>
+
+      <audio id="vo-audio" src="voiceover.mp3" data-start="0" data-duration="__VO_DURATION__" data-track-index="14" data-volume="1"></audio>
+    </div>
+
+    <script src="timeline.js"></script>
+  </body>
+</html>

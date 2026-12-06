@@ -1,0 +1,19 @@
+{
+  "type": "video",
+  "source": "D:\\_NewLearning\\tue-video-studio\\styles\\exmaple-3.mp4",
+  "width": 720,
+  "height": 1280,
+  "fps": "25/1",
+  "duration_sec": 17.87,
+  "scene_cuts": 10,
+  "avg_shot_length_sec": 1.79,
+  "palette": [
+    "#7E7D78",
+    "#6E6D6B",
+    "#524345",
+    "#7D7E78",
+    "#807C78",
+    "#807F79"
+  ],
+  "keyframe": "D:\\_NewLearning\\tue-video-studio\\styles\\exmaple-3.analysis.keyframe.jpg"
+}

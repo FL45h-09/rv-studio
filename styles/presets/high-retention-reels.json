@@ -1,0 +1,36 @@
+{
+  "name": "high-retention-reels",
+  "description": "High-retention YouTube/Reels/Shorts motion graphics (Iman Gadzhi / Ali Abdaal inspired): dark studio backdrop, bold kinetic typography, glassmorphic data cards, snappy spring easing, and word-synced captions.",
+  "supported_formats": {
+    "vertical": { "width": 1080, "height": 1920, "fps": 30 },
+    "horizontal": { "width": 1920, "height": 1080, "fps": 30 }
+  },
+  "palette": {
+    "background": "#0B0D12",
+    "surface": "rgba(255, 255, 255, 0.06)",
+    "surface_border": "rgba(255, 255, 255, 0.14)",
+    "text_primary": "#F8FAFC",
+    "text_muted": "#94A3B8",
+    "accent_primary": "#38BDF8",
+    "accent_highlight": "#FACC15",
+    "accent_alert": "#F43F5E"
+  },
+  "typography": {
+    "display_font": "'Inter', 'Plus Jakarta Sans', system-ui, sans-serif",
+    "mono_font": "'JetBrains Mono', monospace",
+    "hook_size_px": 84,
+    "caption_size_px": 62,
+    "body_size_px": 40
+  },
+  "pacing": {
+    "hook_duration_sec": 3.0,
+    "pattern_interrupt_interval_sec": 3.0,
+    "default_ease": "power3.out",
+    "snap_ease": "back.out(1.4)"
+  },
+  "audio": {
+    "target_lufs": -14.0,
+    "true_peak_db": -1.5,
+    "bgm_duck_db": -18.0
+  }
+}

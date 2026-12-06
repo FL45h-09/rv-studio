@@ -1,0 +1,31 @@
+{
+  "canvas": { "width": 1080, "height": 1920, "aspect_ratio": "9:16" },
+  "source_guides": [
+    "styles/instasafezone/insta-safe-zone-1.jpg",
+    "styles/instasafezone/insta-safe-zone-2.jpg",
+    "styles/instasafezone/insta-safe-zone-3.jpg",
+    "styles/instasafezone/insta-safe-zone-4.jpg"
+  ],
+  "no_go_zones_px": {
+    "top": 270,
+    "bottom": 335,
+    "left": 33,
+    "right": 33,
+    "right_action_bar_width": 150,
+    "right_action_bar_top": 980
+  },
+  "safe_zone_px": {
+    "top": 270,
+    "bottom": 350,
+    "left": 72,
+    "right": 110,
+    "usable_width": 898,
+    "usable_height": 1300
+  },
+  "zones": {
+    "header_top_px": 225,
+    "hero_stage_top_px": 435,
+    "hero_stage_width_px": 880,
+    "captions_bottom_px": 370
+  }
+}
