@@ -1,0 +1,36 @@
+{
+  "project_id": "tue-carpet-area-illusion",
+  "brand": "TUE — The Urban Estate",
+  "preset_source": "styles/presets/tue-brand.json",
+  "website": "https://theurbanestate.co",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "palette": {
+    "bg_dark": "#0F172A",
+    "surface_dark": "#1E293B",
+    "border_dark": "rgba(148, 163, 184, 0.22)",
+    "text_primary": "#F8FAFC",
+    "text_muted": "#94A3B8",
+    "brand_blue": "#2563EB",
+    "accent_sky": "#38BDF8",
+    "accent_emerald": "#34D399",
+    "accent_amber": "#D97706",
+    "accent_red": "#EF4444"
+  },
+  "typography": {
+    "heading_font": "'Manrope', system-ui, sans-serif",
+    "body_font": "'DM Sans', system-ui, sans-serif",
+    "mono_font": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;700;800&display=swap"
+  },
+  "branding_graphics": {
+    "watermark": "THE URBAN ESTATE",
+    "badge": "TUE · INVESTOR BRIEF",
+    "motif": "Architectural blueprint grid + glowing #2563EB/#38BDF8 glassmorphic data cards",
+    "cta": "Follow @theurbanestate.co for smarter real estate"
+  }
+}

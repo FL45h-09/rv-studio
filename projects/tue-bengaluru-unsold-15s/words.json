@@ -1,0 +1,237 @@
+{
+  "language": "en",
+  "duration": 21.72,
+  "text": "Over 75,000 flats are sitting unsold in Bangalore right now. Builders launched 18,000 new homes last quarter, but buyers only picked up 15,000. Inventory jumped 21%, which means buyers finally have real negotiation power. Save this post and follow the Urban A-State.",
+  "words": [
+    {
+      "word": "Over",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "word": "75",
+      "start": 0.4,
+      "end": 0.98
+    },
+    {
+      "word": ",000",
+      "start": 0.98,
+      "end": 1.46
+    },
+    {
+      "word": "flats",
+      "start": 1.46,
+      "end": 1.82
+    },
+    {
+      "word": "are",
+      "start": 1.82,
+      "end": 2.2
+    },
+    {
+      "word": "sitting",
+      "start": 2.2,
+      "end": 2.5
+    },
+    {
+      "word": "unsold",
+      "start": 2.5,
+      "end": 3.06
+    },
+    {
+      "word": "in",
+      "start": 3.06,
+      "end": 3.42
+    },
+    {
+      "word": "Bangalore",
+      "start": 3.42,
+      "end": 3.86
+    },
+    {
+      "word": "right",
+      "start": 3.86,
+      "end": 4.16
+    },
+    {
+      "word": "now.",
+      "start": 4.16,
+      "end": 4.42
+    },
+    {
+      "word": "Builders",
+      "start": 5.14,
+      "end": 5.62
+    },
+    {
+      "word": "launched",
+      "start": 5.62,
+      "end": 6.04
+    },
+    {
+      "word": "18",
+      "start": 6.04,
+      "end": 6.46
+    },
+    {
+      "word": ",000",
+      "start": 6.46,
+      "end": 7.04
+    },
+    {
+      "word": "new",
+      "start": 7.04,
+      "end": 7.22
+    },
+    {
+      "word": "homes",
+      "start": 7.22,
+      "end": 7.56
+    },
+    {
+      "word": "last",
+      "start": 7.56,
+      "end": 8.0
+    },
+    {
+      "word": "quarter,",
+      "start": 8.0,
+      "end": 8.44
+    },
+    {
+      "word": "but",
+      "start": 8.82,
+      "end": 9.04
+    },
+    {
+      "word": "buyers",
+      "start": 9.04,
+      "end": 9.34
+    },
+    {
+      "word": "only",
+      "start": 9.34,
+      "end": 9.88
+    },
+    {
+      "word": "picked",
+      "start": 9.88,
+      "end": 10.14
+    },
+    {
+      "word": "up",
+      "start": 10.14,
+      "end": 10.38
+    },
+    {
+      "word": "15",
+      "start": 10.38,
+      "end": 10.78
+    },
+    {
+      "word": ",000.",
+      "start": 10.78,
+      "end": 11.3
+    },
+    {
+      "word": "Inventory",
+      "start": 12.0,
+      "end": 12.56
+    },
+    {
+      "word": "jumped",
+      "start": 12.56,
+      "end": 12.84
+    },
+    {
+      "word": "21%,",
+      "start": 12.84,
+      "end": 13.84
+    },
+    {
+      "word": "which",
+      "start": 13.84,
+      "end": 14.48
+    },
+    {
+      "word": "means",
+      "start": 14.48,
+      "end": 14.78
+    },
+    {
+      "word": "buyers",
+      "start": 14.78,
+      "end": 15.14
+    },
+    {
+      "word": "finally",
+      "start": 15.14,
+      "end": 15.64
+    },
+    {
+      "word": "have",
+      "start": 15.64,
+      "end": 16.04
+    },
+    {
+      "word": "real",
+      "start": 16.04,
+      "end": 16.32
+    },
+    {
+      "word": "negotiation",
+      "start": 16.32,
+      "end": 16.92
+    },
+    {
+      "word": "power.",
+      "start": 16.92,
+      "end": 17.3
+    },
+    {
+      "word": "Save",
+      "start": 18.2,
+      "end": 18.46
+    },
+    {
+      "word": "this",
+      "start": 18.46,
+      "end": 18.76
+    },
+    {
+      "word": "post",
+      "start": 18.76,
+      "end": 19.06
+    },
+    {
+      "word": "and",
+      "start": 19.06,
+      "end": 19.46
+    },
+    {
+      "word": "follow",
+      "start": 19.46,
+      "end": 19.78
+    },
+    {
+      "word": "the",
+      "start": 19.78,
+      "end": 19.98
+    },
+    {
+      "word": "Urban",
+      "start": 19.98,
+      "end": 20.32
+    },
+    {
+      "word": "A",
+      "start": 20.32,
+      "end": 20.62
+    },
+    {
+      "word": "-State.",
+      "start": 20.62,
+      "end": 20.9
+    }
+  ]
+}

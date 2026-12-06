@@ -1,0 +1,35 @@
+{
+  "project_id": "tue-rera-builder-audit",
+  "brand": "TUE — The Urban Estate",
+  "preset_source": "styles/presets/tue-brand.json",
+  "website": "https://theurbanestate.co",
+  "tagline": "Independent property research. Clear decisions.",
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "palette": {
+    "background": "#F8FAFC",
+    "surface": "#FFFFFF",
+    "grid_line": "rgba(15, 23, 42, 0.045)",
+    "text_primary": "#0F172A",
+    "text_muted": "#475569",
+    "brand_blue": "#1D4ED8",
+    "trust_green": "#047857",
+    "card_bg": "#0F172A",
+    "card_text": "#F8FAFC",
+    "card_text_muted": "#CBD5E1",
+    "card_highlight": "#7DD3FC",
+    "card_divider": "rgba(148, 163, 184, 0.25)"
+  },
+  "typography": {
+    "heading": "Manrope 800, 96px, -3px tracking",
+    "headline_highlight": "DM Sans italic 500, #1D4ED8",
+    "eyebrow": "DM Sans 700, 28px, uppercase, 4px tracking, #475569",
+    "hero_number": "Manrope 800, 136px, tabular-nums, #7DD3FC",
+    "body": "DM Sans 400/500/700, 32px",
+    "footnote": "24px, #475569"
+  }
+}

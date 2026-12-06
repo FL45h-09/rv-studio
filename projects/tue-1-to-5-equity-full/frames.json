@@ -1,0 +1,8 @@
+[
+  { "id": "frame-1", "start": 0.00, "end": 6.10 },
+  { "id": "frame-2", "start": 6.10, "end": 13.50, "sfx": "raw/sfx/whoosh.wav", "bar_times": [8.48, 10.78], "chime_at": 12.60 },
+  { "id": "frame-3", "start": 13.50, "end": 22.10, "sfx": "raw/sfx/pop.wav", "bar_times": [14.50, 18.00], "chime_at": 20.50 },
+  { "id": "frame-4", "start": 22.10, "end": 31.10, "sfx": "raw/sfx/whoosh.wav", "has_counter": true },
+  { "id": "frame-5", "start": 31.10, "end": 38.70, "sfx": "raw/sfx/pop.wav", "bar_times": [32.24, 32.80, 33.40, 34.10], "chime_at": 37.60 },
+  { "id": "frame-6", "start": 38.70, "end": 44.68, "sfx": "raw/sfx/whoosh.wav" }
+]

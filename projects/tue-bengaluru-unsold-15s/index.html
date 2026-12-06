@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="stylesheet" href="assets/fonts.css" />
+    <link rel="stylesheet" href="assets/tue-base.css" />
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      .photo-card {
+        position: relative;
+        width: 100%;
+        border-radius: 26px;
+        overflow: hidden;
+        border: 3px solid #0F172A;
+        box-shadow: 0 24px 48px rgba(15, 23, 42, 0.16);
+        background: #0F172A;
+      }
+      .photo-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        opacity: 0.88;
+      }
+      .photo-badge {
+        position: absolute;
+        left: 24px;
+        bottom: 24px;
+        background: rgba(15, 23, 42, 0.92);
+        color: #FFFFFF;
+        padding: 12px 22px;
+        border-radius: 999px;
+        font-family: "DM Sans", sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        border: 1px solid rgba(125, 211, 252, 0.35);
+      }
+      .pin-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: #DC2626;
+        color: #FFFFFF;
+        padding: 12px 24px;
+        border-radius: 999px;
+        font-family: "Manrope", sans-serif;
+        font-size: 26px;
+        font-weight: 800;
+        letter-spacing: 0.05em;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="22.12"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="bg-grid" class="bp-grid clip" data-start="0" data-duration="22.12" data-track-index="0"></div>
+      <div id="grain" class="paper-grain clip" data-layout-ignore data-start="0" data-duration="22.12" data-track-index="1"></div>
+      <img id="ribbon-bg" src="assets/ribbon.svg" alt="" class="clip" data-layout-ignore data-start="0" data-duration="22.12" data-track-index="2" style="position:absolute; top: 960px; left: 72px; width: 900px; opacity: 0.16; pointer-events:none;" />
+      <div id="xhair-1" class="crosshair clip" data-layout-ignore data-start="0" data-duration="22.12" data-track-index="3" style="top: 380px; left: 76px;">+</div>
+      <div id="xhair-2" class="crosshair clip" data-layout-ignore data-start="0" data-duration="22.12" data-track-index="4" style="bottom: 375px; right: 115px;">+</div>
+
+      <!-- Header: Logo icon only -->
+      <div id="header" class="header clip" data-start="0" data-duration="22.12" data-track-index="5">
+        <img src="assets/tue-logo.svg" alt="TUE" class="brand-logo" />
+        <div class="brief-pill">Market Pulse</div>
+      </div>
+
+      <div id="camera" class="clip" data-start="0" data-duration="22.12" data-track-index="6">
+        <!-- Beat 1 (0 - 5.00s): 3s Hook with Skyline Photo + Spinning Focus Ring -->
+        <div id="frame-1" class="frame" style="top: 400px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 14px;">
+            <div class="eyebrow" style="margin-bottom:0;">00001 · BENGALURU INVENTORY</div>
+            <svg viewBox="0 0 120 32" style="width:120px; height:32px;">
+              <rect class="barcode-rect" x="0" y="0" width="6" height="32" fill="#0F172A"/>
+              <rect class="barcode-rect" x="10" y="0" width="3" height="32" fill="#0F172A"/>
+              <rect class="barcode-rect" x="18" y="0" width="9" height="32" fill="#0F172A"/>
+              <rect class="barcode-rect" x="32" y="0" width="4" height="32" fill="#0F172A"/>
+              <rect class="barcode-rect" x="42" y="0" width="10" height="32" fill="#0F172A"/>
+              <rect class="barcode-rect" x="58" y="0" width="3" height="32" fill="#0F172A"/>
+              <rect class="barcode-rect" x="66" y="0" width="8" height="32" fill="#0F172A"/>
+              <rect class="barcode-rect" x="80" y="0" width="5" height="32" fill="#0F172A"/>
+              <rect class="barcode-rect" x="92" y="0" width="10" height="32" fill="#0F172A"/>
+            </svg>
+          </div>
+          <div class="headline headline-xl">
+            <span class="hl-sweep"><span class="hl-sweep-bg"></span><span class="hl-italic">75,000+ Flats</span></span> Still Unsold
+          </div>
+          <div class="pin-pill">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            BENGALURU · OVERSUPPLY ALERT
+          </div>
+
+          <div class="photo-card float-prop" style="height: 410px; margin-top: 32px;">
+            <img src="assets/skyline.jpg" alt="City skyline" />
+            <div class="photo-badge">75,000+ UNSOLD UNITS</div>
+          </div>
+        </div>
+
+        <!-- Beat 2 (5.00 - 11.80s): Supply vs Sales Bars synced to VO + Crane Photo -->
+        <div id="frame-2" class="frame" style="opacity: 0; top: 400px;">
+          <div class="eyebrow">00002 · LAST QUARTER DATA</div>
+          <div class="headline">Supply is <span class="hl-italic">outpacing sales</span></div>
+
+          <div class="photo-card" style="height: 220px; margin-top: 22px;">
+            <img src="assets/crane.jpg" alt="Construction crane" />
+            <div class="photo-badge">NEW LAUNCHES VS ABSORPTION</div>
+          </div>
+
+          <div class="chart-wrap" style="margin-top: 24px;">
+            <div class="bar-item">
+              <div class="bar-meta"><span>New Homes Launched</span><span style="color:#DC2626;">18,000+</span></div>
+              <div class="bar-track"><div class="bar-fill" data-at="6.04" style="width: 88%; background:#DC2626;"></div></div>
+            </div>
+            <div class="bar-item">
+              <div class="bar-meta"><span>Homes Sold (Picked Up)</span><span style="color:#1D4ED8;">~15,000</span></div>
+              <div class="bar-track"><div class="bar-fill" data-at="9.88" style="width: 72%;"></div></div>
+            </div>
+          </div>
+          <div class="footnote">3,000+ excess units added to unsold stock in a single quarter.</div>
+        </div>
+
+        <!-- Beat 3 (11.80 - 18.00s): 21% Inventory Jump Odometer + Apartment Photo -->
+        <div id="frame-3" class="frame" style="opacity: 0; top: 400px;">
+          <div class="eyebrow">00003 · BUYER ADVANTAGE</div>
+          <div class="headline">Inventory <span class="hl-italic">jumped 21%</span></div>
+          <svg viewBox="0 0 260 48" fill="none" style="margin-top: 10px; width: 220px; height: 44px;">
+            <path class="draw-path" d="M10 36 C 70 10, 160 12, 240 28" stroke="#1D4ED8" stroke-width="5" stroke-dasharray="10 10" stroke-linecap="round" />
+          </svg>
+          <div class="data-card" style="margin-top: 8px; padding: 34px 40px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap: 24px;">
+              <div>
+                <div class="hero-fig" data-count-to="21" data-count-suffix="% ↑" style="font-size: 92px;">21% ↑</div>
+                <div class="card-explain" style="margin-top: 8px;">YoY rise in unsold inventory</div>
+              </div>
+              <div style="width: 240px; height: 170px; border-radius: 18px; overflow: hidden; border: 2px solid rgba(125,211,252,0.4); flex-shrink:0;">
+                <img src="assets/apartments.jpg" alt="Modern apartments" style="width:100%; height:100%; object-fit:cover;" />
+              </div>
+            </div>
+            <div style="margin-top: 24px; padding-top: 20px; border-top: 1px solid rgba(148,163,184,0.25); display:flex; justify-content:space-between; font-size:30px;">
+              <span style="color:#CBD5E1;">Negotiation Power</span>
+              <span style="color:#22C55E; font-weight:800;">IN BUYER'S FAVOR</span>
+            </div>
+          </div>
+          <div class="footnote">More ready-to-move options = better builder discounts &amp; payment plans.</div>
+        </div>
+
+        <!-- Beat 4 (18.00 - 22.12s): End-Card CTA -->
+        <div id="frame-4" class="frame" style="opacity: 0; top: 440px;">
+          <div class="eyebrow">00004 · NEXT STEP</div>
+          <div class="headline headline-xl">Use this data <span class="hl-italic">to negotiate.</span></div>
+          <div class="end-cta-card">
+            <div class="end-col">
+              <svg class="end-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              <div>
+                <div class="end-title">SAVE THIS POST</div>
+                <div class="end-sub">FOR YOUR NEXT PROPERTY SEARCH.</div>
+              </div>
+            </div>
+            <div class="end-divider"></div>
+            <div class="end-col">
+              <svg class="end-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+              <div>
+                <div class="end-title">FOLLOW</div>
+                <div class="handle-pill">@theurbanestate</div>
+                <div class="end-sub">for more real estate insights.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kinetic English Word-Pop Captions -->
+      <div id="captions" class="caption-box clip" data-start="0" data-duration="22.12" data-track-index="12">
+        <div id="caption-pill" class="caption-pill"></div>
+      </div>
+
+      <audio id="vo-audio" src="voiceover.mp3" data-start="0" data-duration="21.72" data-track-index="14" data-volume="1"></audio>
+    </div>
+
+    <script src="timeline.js"></script>
+  </body>
+</html>

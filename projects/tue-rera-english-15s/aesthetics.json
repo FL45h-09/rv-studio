@@ -1,0 +1,9 @@
+{
+  "project_id": "tue-rera-english-15s",
+  "brand": "TUE — The Urban Estate",
+  "preset_source": "styles/presets/tue-brand.json",
+  "safezone_source": "styles/presets/safezone.json",
+  "website": "https://theurbanestate.co",
+  "format": { "aspect_ratio": "9:16", "width": 1080, "height": 1920, "fps": 30 },
+  "voice": { "provider": "edge", "lang": "en", "gender": "random", "rate": "+14%" }
+}

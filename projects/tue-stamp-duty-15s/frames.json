@@ -1,0 +1,6 @@
+[
+  { "id": "frame-1", "start": 0.00, "end": 2.80 },
+  { "id": "frame-2", "start": 2.80, "end": 6.50, "sfx": "raw/sfx/pop.wav" },
+  { "id": "frame-3", "start": 6.50, "end": 13.50, "sfx": "raw/sfx/whoosh.wav", "chime_at": 10.50 },
+  { "id": "frame-4", "start": 13.50, "end": 16.82, "sfx": "raw/sfx/pop.wav" }
+]

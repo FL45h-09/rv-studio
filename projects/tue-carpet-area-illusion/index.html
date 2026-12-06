@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <style>
+      /* Brand Aesthetics: TUE — The Urban Estate (theurbanestate.co) */
+      :root {
+        --bg-dark: #0f172a;
+        --surface: #1e293b;
+        --surface-glass: rgba(30, 41, 59, 0.82);
+        --border: rgba(148, 163, 184, 0.24);
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --brand-blue: #2563eb;
+        --sky: #38bdf8;
+        --emerald: #34d399;
+        --amber: #d97706;
+        --red: #ef4444;
+        --font-head: 'Manrope', system-ui, sans-serif;
+        --font-body: 'DM Sans', system-ui, sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--bg-dark);
+        color: var(--text);
+        font-family: var(--font-body);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+      }
+      .bp-grid {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+        background-size: 64px 64px;
+      }
+      .ambient-glow {
+        position: absolute;
+        width: 960px;
+        height: 960px;
+        top: 120px;
+        left: 60px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(37, 99, 235, 0.24) 0%, rgba(15, 23, 42, 0) 70%);
+      }
+      .top-bar {
+        position: absolute;
+        top: 300px;
+        left: 110px;
+        right: 110px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .brand-pill {
+        padding: 12px 26px;
+        border-radius: 999px;
+        background: var(--surface-glass);
+        border: 1px solid var(--border);
+        font-family: var(--font-head);
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        color: var(--sky);
+      }
+      .site-tag {
+        font-family: var(--font-body);
+        font-size: 28px;
+        font-weight: 500;
+        color: var(--muted);
+      }
+      .stage-card {
+        position: absolute;
+        top: 410px;
+        left: 110px;
+        width: 860px;
+        padding: 52px;
+        border-radius: 32px;
+        background: var(--surface-glass);
+        border: 1px solid var(--border);
+        box-shadow: 0 32px 80px rgba(2, 6, 23, 0.55);
+      }
+      .eyebrow {
+        font-family: var(--font-head);
+        font-size: 28px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--sky);
+        margin-bottom: 18px;
+      }
+      .hero-num {
+        font-family: var(--font-head);
+        font-size: 96px;
+        font-weight: 800;
+        line-height: 1.02;
+        letter-spacing: -0.03em;
+        font-variant-numeric: tabular-nums;
+      }
+      .hero-sub {
+        margin-top: 18px;
+        font-size: 38px;
+        font-weight: 500;
+        color: var(--muted);
+        line-height: 1.35;
+      }
+      .alert-chip {
+        display: inline-block;
+        margin-top: 30px;
+        padding: 16px 30px;
+        border-radius: 16px;
+        background: rgba(239, 68, 68, 0.16);
+        border: 1px solid rgba(239, 68, 68, 0.45);
+        color: #fca5a5;
+        font-family: var(--font-head);
+        font-size: 34px;
+        font-weight: 800;
+      }
+      .floor-box {
+        margin-top: 28px;
+        width: 100%;
+        height: 330px;
+        border-radius: 20px;
+        border: 3px solid var(--sky);
+        background: rgba(37, 99, 235, 0.12);
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .floor-inner {
+        width: 100%;
+        height: 100%;
+        border-radius: 14px;
+        background: rgba(52, 211, 153, 0.18);
+        border: 3px solid var(--emerald);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+      }
+      .floor-label {
+        font-family: var(--font-head);
+        font-size: 46px;
+        font-weight: 800;
+        color: var(--text);
+      }
+      .floor-sub {
+        font-size: 30px;
+        color: var(--sky);
+        margin-top: 8px;
+        font-weight: 600;
+      }
+      .lost-row {
+        margin-top: 24px;
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      .lost-pill {
+        padding: 12px 22px;
+        border-radius: 12px;
+        background: rgba(239, 68, 68, 0.16);
+        border: 1px solid rgba(239, 68, 68, 0.4);
+        font-size: 28px;
+        font-weight: 700;
+        color: #fecaca;
+      }
+      .rate-row {
+        margin-top: 28px;
+        padding: 28px 32px;
+        border-radius: 20px;
+        background: rgba(15, 23, 42, 0.65);
+        border: 1px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .rate-label {
+        font-size: 30px;
+        color: var(--muted);
+        font-weight: 600;
+      }
+      .rate-val-old {
+        font-family: var(--font-head);
+        font-size: 46px;
+        font-weight: 700;
+        color: var(--muted);
+        text-decoration: line-through;
+      }
+      .rate-val-new {
+        font-family: var(--font-head);
+        font-size: 54px;
+        font-weight: 800;
+        color: var(--amber);
+      }
+      .gauge-track {
+        margin-top: 34px;
+        width: 100%;
+        height: 28px;
+        border-radius: 999px;
+        background: rgba(148, 163, 184, 0.16);
+        overflow: hidden;
+      }
+      .gauge-fill {
+        width: 0%;
+        height: 100%;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--brand-blue), var(--emerald));
+      }
+      .caption-box {
+        position: absolute;
+        bottom: 540px;
+        left: 120px;
+        right: 120px;
+        min-height: 150px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      .caption-line {
+        font-family: var(--font-head);
+        font-size: 56px;
+        font-weight: 800;
+        line-height: 1.22;
+        color: var(--text);
+        text-shadow: 0 10px 32px rgba(2, 6, 23, 0.9);
+      }
+      .caption-hi {
+        color: var(--sky);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="58.5"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="bg-grid" class="bp-grid clip" data-start="0" data-duration="58.5" data-track-index="0"></div>
+      <div id="bg-glow" class="ambient-glow clip" data-start="0" data-duration="58.5" data-track-index="1"></div>
+
+      <div id="top-bar" class="top-bar clip" data-start="0" data-duration="58.5" data-track-index="2">
+        <div class="brand-pill">THE URBAN ESTATE</div>
+        <div class="site-tag">theurbanestate.co</div>
+      </div>
+
+      <!-- Scene 1: Hook (0s - 8.8s) -->
+      <div id="scene-hook" class="stage-card clip" data-start="0" data-duration="8.8" data-track-index="3">
+        <div class="eyebrow">Luxury Buyer Alert</div>
+        <div class="hero-num">₹5 CRORE</div>
+        <div class="hero-sub">Luxury flat kharid rahe ho?</div>
+        <div id="hook-chip" class="alert-chip">-30% SPACE NEVER DELIVERED</div>
+      </div>
+
+      <!-- Scene 2 & 3: Brochure vs RERA Carpet Area (8.8s - 33.4s) -->
+      <div id="scene-floor" class="stage-card clip" data-start="8.8" data-duration="24.6" data-track-index="4" style="opacity: 0;">
+        <div id="floor-eyebrow" class="eyebrow">Brochure Promise vs RERA Reality</div>
+        <div id="floor-box" class="floor-box">
+          <div id="floor-inner" class="floor-inner">
+            <div id="floor-num" class="floor-label">3,000 SQ.FT</div>
+            <div id="floor-sub" class="floor-sub">Super Built-Up Area</div>
+          </div>
+        </div>
+        <div id="lost-pills" class="lost-row" style="opacity: 0;">
+          <div class="lost-pill">Lobby</div>
+          <div class="lost-pill">Lift Shafts</div>
+          <div class="lost-pill">Common Walls</div>
+        </div>
+      </div>
+
+      <!-- Scene 4: Effective Price Shock (33.4s - 43.0s) -->
+      <div id="scene-cost" class="stage-card clip" data-start="33.4" data-duration="9.6" data-track-index="5" style="opacity: 0;">
+        <div class="eyebrow">The Real Investor Math</div>
+        <div class="rate-row">
+          <div class="rate-label">Brochure Rate</div>
+          <div class="rate-val-old">₹16,600 / sq.ft</div>
+        </div>
+        <div class="rate-row" style="border-color: rgba(217, 119, 6, 0.6);">
+          <div class="rate-label" style="color: #f8fafc;">Actual Carpet Rate</div>
+          <div class="rate-val-new">₹23,800 / sq.ft</div>
+        </div>
+      </div>
+
+      <!-- Scene 5: Investor Rule (43.0s - 50.4s) -->
+      <div id="scene-rule" class="stage-card clip" data-start="43.0" data-duration="7.4" data-track-index="6" style="opacity: 0;">
+        <div class="eyebrow">Smart Investor Rule</div>
+        <div class="hero-num" style="font-size: 72px; color: #34d399;">70%+ CARPET</div>
+        <div class="hero-sub">Always audit RERA Carpet Efficiency before booking.</div>
+        <div class="gauge-track"><div id="gauge-fill" class="gauge-fill"></div></div>
+      </div>
+
+      <!-- Scene 6: TUE Outro (50.4s - 58.5s) -->
+      <div id="scene-outro" class="stage-card clip" data-start="50.4" data-duration="8.1" data-track-index="7" style="opacity: 0; text-align: center;">
+        <div class="eyebrow" style="color: #38bdf8;">Save This Reel</div>
+        <div class="hero-num" style="font-size: 78px;">THE URBAN ESTATE</div>
+        <div class="hero-sub">Smart Real Estate Insights · theurbanestate.co</div>
+      </div>
+
+      <!-- Word-synced Hinglish Captions -->
+      <div id="captions" class="caption-box clip" data-start="0" data-duration="58.5" data-track-index="8">
+        <div id="caption-text" class="caption-line">₹5 Crore ka luxury flat</div>
+      </div>
+
+      <audio id="vo-audio" src="voiceover.mp3" data-start="0" data-duration="58.392" data-track-index="9" data-volume="1"></audio>
+    </div>
+
+    <script>
+      const PHRASES = [
+        { t: 0.00, html: '<span class="caption-hi">₹5 Crore</span> ka luxury flat' },
+        { t: 2.74, html: 'par kya aapko pata hai' },
+        { t: 5.50, html: '<span class="caption-hi">30% space</span> kabhi nahi milega?' },
+        { t: 9.00, html: 'Brochure mein likha hota hai' },
+        { t: 11.22, html: '<span class="caption-hi">3,000 sq.ft</span> Super Built-Up' },
+        { t: 15.36, html: 'Sunne mein grand lagta hai' },
+        { t: 18.80, html: 'Par <span class="caption-hi">RERA Carpet Area</span> check karo' },
+        { t: 22.04, html: 'Actual usable space sirf <span class="caption-hi">2,100 sq.ft</span>' },
+        { t: 26.80, html: 'Baki <span class="caption-hi">900 sq.ft</span> kahan gaya?' },
+        { t: 29.88, html: 'Lobby, lift shafts &amp; common walls' },
+        { t: 33.98, html: '₹16,600/sq.ft wali deal' },
+        { t: 37.78, html: 'Asal mein <span class="caption-hi">₹23,800/sq.ft</span> ki hai' },
+        { t: 43.16, html: 'Smart investors dekhte hain' },
+        { t: 46.80, html: '<span class="caption-hi">RERA Carpet Efficiency</span>' },
+        { t: 50.40, html: 'Save this Reel &amp; follow <span class="caption-hi">TUE</span>' }
+      ];
+
+      const capEl = document.getElementById("caption-text");
+      const tl = gsap.timeline({ paused: true });
+
+      // Frame 0 visible hook + subtle pop
+      tl.fromTo("#scene-hook", { scale: 0.97, opacity: 1 }, { scale: 1, opacity: 1, duration: 0.4, ease: "power3.out" }, 0);
+      tl.fromTo("#hook-chip", { scale: 0.95 }, { scale: 1.03, duration: 0.35, ease: "back.out(1.5)" }, 4.74);
+      tl.to("#scene-hook", { opacity: 0, y: -30, duration: 0.35, ease: "power2.in" }, 8.45);
+
+      // Scene 2: Brochure 3,000 sq.ft
+      tl.fromTo("#scene-floor", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 8.80);
+
+      // Scene 3: Shrink inner box to 70% (2,100 sq.ft RERA Carpet)
+      tl.to("#floor-inner", { width: "70%", height: "72%", duration: 0.9, ease: "expo.out" }, 21.8);
+      tl.call(() => {
+        document.getElementById("floor-num").textContent = "2,100 SQ.FT";
+        document.getElementById("floor-sub").textContent = "Actual RERA Carpet (-900 sq.ft)";
+        document.getElementById("floor-sub").style.color = "#34d399";
+      }, null, 22.0);
+      tl.fromTo("#lost-pills", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 28.46);
+      tl.to("#scene-floor", { opacity: 0, y: -30, duration: 0.35, ease: "power2.in" }, 33.0);
+
+      // Scene 4: Effective Price Math
+      tl.fromTo("#scene-cost", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 33.40);
+      tl.to("#scene-cost", { opacity: 0, y: -30, duration: 0.35, ease: "power2.in" }, 42.65);
+
+      // Scene 5: Investor Rule
+      tl.fromTo("#scene-rule", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 43.00);
+      tl.to("#gauge-fill", { width: "74%", duration: 1.2, ease: "power3.out" }, 43.40);
+      tl.to("#scene-rule", { opacity: 0, y: -30, duration: 0.35, ease: "power2.in" }, 50.0);
+
+      // Scene 6: TUE Branded Outro
+      tl.fromTo("#scene-outro", { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.4)" }, 50.40);
+
+      // Synced Caption Swaps
+      PHRASES.forEach((p, idx) => {
+        if (idx === 0) return;
+        tl.call(() => { capEl.innerHTML = p.html; }, null, p.t);
+        tl.fromTo(capEl, { y: 12, opacity: 0.7 }, { y: 0, opacity: 1, duration: 0.16, ease: "power2.out" }, p.t);
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

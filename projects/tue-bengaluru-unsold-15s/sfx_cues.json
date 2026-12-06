@@ -1,0 +1,72 @@
+[
+  {
+    "file": "raw/sfx/subdrop.wav",
+    "at": 0.05,
+    "volume": 0.55
+  },
+  {
+    "file": "raw/sfx/whoosh.wav",
+    "at": 5.0,
+    "volume": 0.48
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 6.04,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 9.88,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/chime.wav",
+    "at": 10.78,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 11.8,
+    "volume": 0.48
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 12.05,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 12.18,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 12.31,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 12.44,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 12.57,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 12.7,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/chime.wav",
+    "at": 12.92,
+    "volume": 0.42
+  },
+  {
+    "file": "raw/sfx/whoosh.wav",
+    "at": 18.0,
+    "volume": 0.48
+  }
+]

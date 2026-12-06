@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --bg: #0b0d12;
+        --surface: rgba(255, 255, 255, 0.06);
+        --border: rgba(255, 255, 255, 0.14);
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --highlight: #facc15;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--bg);
+        font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+        color: var(--text);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+      }
+      .glow {
+        position: absolute;
+        width: 900px;
+        height: 900px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(56, 189, 248, 0.22) 0%, rgba(11, 13, 18, 0) 70%);
+        top: 220px;
+        left: 90px;
+        pointer-events: none;
+      }
+      .grid {
+        position: absolute;
+        inset: 0;
+        background-image:
+          linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        background-size: 72px 72px;
+      }
+      .badge {
+        position: absolute;
+        top: 310px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 14px 28px;
+        border-radius: 999px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        font-size: 28px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        color: var(--accent);
+        text-transform: uppercase;
+      }
+      .card {
+        position: absolute;
+        top: 440px;
+        left: 96px;
+        width: 888px;
+        padding: 56px;
+        border-radius: 36px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        backdrop-filter: blur(20px);
+      }
+      .card-title {
+        font-size: 72px;
+        font-weight: 800;
+        line-height: 1.08;
+        letter-spacing: -0.03em;
+      }
+      .card-sub {
+        margin-top: 24px;
+        font-size: 36px;
+        color: var(--muted);
+        line-height: 1.35;
+      }
+      .bar-track {
+        margin-top: 42px;
+        width: 100%;
+        height: 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        overflow: hidden;
+      }
+      .bar-fill {
+        width: 0%;
+        height: 100%;
+        background: linear-gradient(90deg, var(--accent), var(--highlight));
+        border-radius: 999px;
+      }
+      .captions {
+        position: absolute;
+        bottom: 540px;
+        left: 120px;
+        right: 120px;
+        text-align: center;
+        font-size: 68px;
+        font-weight: 800;
+        line-height: 1.2;
+        letter-spacing: -0.02em;
+        text-shadow: 0 10px 30px rgba(0, 0, 0, 0.75);
+      }
+      .word {
+        display: inline-block;
+        margin: 0 10px;
+        opacity: 0;
+        transform: translateY(16px) scale(0.92);
+      }
+      .word.active {
+        color: var(--highlight);
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="6.2"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="bg-grid" class="grid clip" data-start="0" data-duration="6.2" data-track-index="0"></div>
+      <div id="bg-glow" class="glow clip" data-start="0" data-duration="6.2" data-track-index="1"></div>
+
+      <div id="brand-badge" class="badge clip" data-start="0" data-duration="6.2" data-track-index="2">
+        tue-video-studio
+      </div>
+
+      <div id="card-1" class="card clip" data-start="0" data-duration="2.0" data-track-index="3">
+        <div class="card-title">STOP SCROLLING.</div>
+        <div class="card-sub">10+ YOE Motion Graphics Pipeline</div>
+      </div>
+
+      <div id="card-2" class="card clip" data-start="1.45" data-duration="4.75" data-track-index="4" style="opacity: 0;">
+        <div class="card-title" style="color: #38bdf8;">Motion + AI Voice</div>
+        <div class="card-sub">HyperFrames · faster-whisper · Edge-TTS · FFmpeg</div>
+        <div class="bar-track"><div id="progress-fill" class="bar-fill"></div></div>
+      </div>
+
+      <div id="captions" class="captions clip" data-start="0" data-duration="6.2" data-track-index="5"></div>
+      <audio id="vo-audio" src="voiceover.mp3" data-start="0" data-duration="6.12" data-track-index="6" data-volume="1"></audio>
+    </div>
+
+    <script>
+      const WORDS = [
+        { word: "Stop", start: 0.0, end: 0.5, hi: true },
+        { word: "scrolling.", start: 0.5, end: 0.88, hi: true },
+        { word: "Here", start: 1.46, end: 1.64 },
+        { word: "is", start: 1.64, end: 1.9 },
+        { word: "how", start: 1.9, end: 2.1 },
+        { word: "motion", start: 2.1, end: 2.44, hi: true },
+        { word: "graphics", start: 2.44, end: 2.96, hi: true },
+        { word: "and", start: 2.96, end: 4.1 },
+        { word: "AI", start: 4.1, end: 4.48, hi: true },
+        { word: "voiceovers", start: 4.48, end: 5.08 },
+        { word: "work", start: 5.08, end: 5.4 },
+        { word: "together.", start: 5.4, end: 5.74, hi: true }
+      ];
+
+      const capBox = document.getElementById("captions");
+      const wordEls = WORDS.map((w) => {
+        const span = document.createElement("span");
+        span.className = "word" + (w.hi ? " active" : "");
+        span.textContent = w.word;
+        capBox.appendChild(span);
+        return { el: span, ...w };
+      });
+
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo(".badge", { opacity: 1, y: 0 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+      tl.fromTo("#card-1", { opacity: 1, scale: 0.96, y: 0 }, { opacity: 1, scale: 1, y: 0, duration: 0.35, ease: "back.out(1.4)" }, 0);
+      tl.to("#card-1", { opacity: 0, y: -30, duration: 0.25, ease: "power2.in" }, 1.25);
+
+      tl.fromTo("#card-2", { opacity: 0, scale: 0.94, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.4, ease: "power3.out" }, 1.45);
+      tl.to("#progress-fill", { width: "100%", duration: 4.5, ease: "power1.inOut" }, 1.55);
+
+      wordEls.forEach((w) => {
+        tl.to(w.el, { opacity: 1, y: 0, scale: 1, duration: 0.14, ease: "back.out(1.6)" }, w.start);
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

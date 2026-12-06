@@ -1,0 +1,447 @@
+{
+  "language": "en",
+  "duration": 36.168,
+  "text": "Over 75,000 flats are sitting unsold in Bangalore right now. Builders launched 18,000 new homes last quarter, while buyers only picked up 15,000. That pushed unsold inventory up 21% year on year, yet sticker prices haven't dropped. Instead of cutting headline rates, developers quietly offer hidden deals to protect their project valuation. So if you are buying now, negotiate three things, floor rise waivers, free car parking, and flexible payment plans. Save this post before your next site visit, and follow the urban estate.",
+  "words": [
+    {
+      "word": "Over",
+      "start": 0.0,
+      "end": 0.36
+    },
+    {
+      "word": "75",
+      "start": 0.36,
+      "end": 0.86
+    },
+    {
+      "word": ",000",
+      "start": 0.86,
+      "end": 1.4
+    },
+    {
+      "word": "flats",
+      "start": 1.4,
+      "end": 1.7
+    },
+    {
+      "word": "are",
+      "start": 1.7,
+      "end": 2.0
+    },
+    {
+      "word": "sitting",
+      "start": 2.0,
+      "end": 2.28
+    },
+    {
+      "word": "unsold",
+      "start": 2.28,
+      "end": 2.7
+    },
+    {
+      "word": "in",
+      "start": 2.7,
+      "end": 2.92
+    },
+    {
+      "word": "Bangalore",
+      "start": 2.92,
+      "end": 3.34
+    },
+    {
+      "word": "right",
+      "start": 3.34,
+      "end": 3.58
+    },
+    {
+      "word": "now.",
+      "start": 3.58,
+      "end": 3.82
+    },
+    {
+      "word": "Builders",
+      "start": 4.7,
+      "end": 5.18
+    },
+    {
+      "word": "launched",
+      "start": 5.18,
+      "end": 5.52
+    },
+    {
+      "word": "18",
+      "start": 5.52,
+      "end": 5.9
+    },
+    {
+      "word": ",000",
+      "start": 5.9,
+      "end": 6.38
+    },
+    {
+      "word": "new",
+      "start": 6.38,
+      "end": 6.56
+    },
+    {
+      "word": "homes",
+      "start": 6.56,
+      "end": 6.82
+    },
+    {
+      "word": "last",
+      "start": 6.82,
+      "end": 7.14
+    },
+    {
+      "word": "quarter,",
+      "start": 7.14,
+      "end": 7.6
+    },
+    {
+      "word": "while",
+      "start": 7.92,
+      "end": 8.12
+    },
+    {
+      "word": "buyers",
+      "start": 8.12,
+      "end": 8.42
+    },
+    {
+      "word": "only",
+      "start": 8.42,
+      "end": 8.86
+    },
+    {
+      "word": "picked",
+      "start": 8.86,
+      "end": 9.1
+    },
+    {
+      "word": "up",
+      "start": 9.1,
+      "end": 9.3
+    },
+    {
+      "word": "15",
+      "start": 9.3,
+      "end": 9.66
+    },
+    {
+      "word": ",000.",
+      "start": 9.66,
+      "end": 10.14
+    },
+    {
+      "word": "That",
+      "start": 10.92,
+      "end": 11.22
+    },
+    {
+      "word": "pushed",
+      "start": 11.22,
+      "end": 11.46
+    },
+    {
+      "word": "unsold",
+      "start": 11.46,
+      "end": 11.96
+    },
+    {
+      "word": "inventory",
+      "start": 11.96,
+      "end": 12.32
+    },
+    {
+      "word": "up",
+      "start": 12.32,
+      "end": 12.7
+    },
+    {
+      "word": "21",
+      "start": 12.7,
+      "end": 13.08
+    },
+    {
+      "word": "%",
+      "start": 13.08,
+      "end": 13.52
+    },
+    {
+      "word": "year",
+      "start": 13.52,
+      "end": 13.86
+    },
+    {
+      "word": "on",
+      "start": 13.86,
+      "end": 14.04
+    },
+    {
+      "word": "year,",
+      "start": 14.04,
+      "end": 14.3
+    },
+    {
+      "word": "yet",
+      "start": 14.54,
+      "end": 14.7
+    },
+    {
+      "word": "sticker",
+      "start": 14.7,
+      "end": 14.98
+    },
+    {
+      "word": "prices",
+      "start": 14.98,
+      "end": 15.38
+    },
+    {
+      "word": "haven't",
+      "start": 15.38,
+      "end": 15.82
+    },
+    {
+      "word": "dropped.",
+      "start": 15.82,
+      "end": 16.12
+    },
+    {
+      "word": "Instead",
+      "start": 16.8,
+      "end": 17.4
+    },
+    {
+      "word": "of",
+      "start": 17.4,
+      "end": 17.62
+    },
+    {
+      "word": "cutting",
+      "start": 17.62,
+      "end": 17.84
+    },
+    {
+      "word": "headline",
+      "start": 17.84,
+      "end": 18.24
+    },
+    {
+      "word": "rates,",
+      "start": 18.24,
+      "end": 18.64
+    },
+    {
+      "word": "developers",
+      "start": 19.02,
+      "end": 19.26
+    },
+    {
+      "word": "quietly",
+      "start": 19.26,
+      "end": 19.84
+    },
+    {
+      "word": "offer",
+      "start": 19.84,
+      "end": 20.26
+    },
+    {
+      "word": "hidden",
+      "start": 20.26,
+      "end": 20.62
+    },
+    {
+      "word": "deals",
+      "start": 20.62,
+      "end": 21.0
+    },
+    {
+      "word": "to",
+      "start": 21.0,
+      "end": 21.2
+    },
+    {
+      "word": "protect",
+      "start": 21.2,
+      "end": 21.54
+    },
+    {
+      "word": "their",
+      "start": 21.54,
+      "end": 21.74
+    },
+    {
+      "word": "project",
+      "start": 21.74,
+      "end": 22.08
+    },
+    {
+      "word": "valuation.",
+      "start": 22.08,
+      "end": 22.54
+    },
+    {
+      "word": "So",
+      "start": 23.4,
+      "end": 23.78
+    },
+    {
+      "word": "if",
+      "start": 23.78,
+      "end": 23.98
+    },
+    {
+      "word": "you",
+      "start": 23.98,
+      "end": 24.16
+    },
+    {
+      "word": "are",
+      "start": 24.16,
+      "end": 24.3
+    },
+    {
+      "word": "buying",
+      "start": 24.3,
+      "end": 24.52
+    },
+    {
+      "word": "now,",
+      "start": 24.52,
+      "end": 24.8
+    },
+    {
+      "word": "negotiate",
+      "start": 25.18,
+      "end": 25.52
+    },
+    {
+      "word": "three",
+      "start": 25.52,
+      "end": 25.86
+    },
+    {
+      "word": "things,",
+      "start": 25.86,
+      "end": 26.18
+    },
+    {
+      "word": "floor",
+      "start": 26.54,
+      "end": 26.72
+    },
+    {
+      "word": "rise",
+      "start": 26.72,
+      "end": 27.06
+    },
+    {
+      "word": "waivers,",
+      "start": 27.06,
+      "end": 27.5
+    },
+    {
+      "word": "free",
+      "start": 27.5,
+      "end": 27.98
+    },
+    {
+      "word": "car",
+      "start": 27.98,
+      "end": 28.22
+    },
+    {
+      "word": "parking,",
+      "start": 28.22,
+      "end": 28.6
+    },
+    {
+      "word": "and",
+      "start": 28.9,
+      "end": 29.06
+    },
+    {
+      "word": "flexible",
+      "start": 29.06,
+      "end": 29.46
+    },
+    {
+      "word": "payment",
+      "start": 29.46,
+      "end": 29.84
+    },
+    {
+      "word": "plans.",
+      "start": 29.84,
+      "end": 30.3
+    },
+    {
+      "word": "Save",
+      "start": 31.06,
+      "end": 31.5
+    },
+    {
+      "word": "this",
+      "start": 31.5,
+      "end": 31.72
+    },
+    {
+      "word": "post",
+      "start": 31.72,
+      "end": 31.98
+    },
+    {
+      "word": "before",
+      "start": 31.98,
+      "end": 32.32
+    },
+    {
+      "word": "your",
+      "start": 32.32,
+      "end": 32.52
+    },
+    {
+      "word": "next",
+      "start": 32.52,
+      "end": 32.76
+    },
+    {
+      "word": "site",
+      "start": 32.76,
+      "end": 33.1
+    },
+    {
+      "word": "visit,",
+      "start": 33.1,
+      "end": 33.42
+    },
+    {
+      "word": "and",
+      "start": 33.8,
+      "end": 33.96
+    },
+    {
+      "word": "follow",
+      "start": 33.96,
+      "end": 34.28
+    },
+    {
+      "word": "the",
+      "start": 34.28,
+      "end": 34.48
+    },
+    {
+      "word": "urban",
+      "start": 34.48,
+      "end": 34.78
+    },
+    {
+      "word": "Estate.",
+      "start": 34.78,
+      "end": 35.12
+    }
+  ]
+}

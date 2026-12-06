@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <link rel="stylesheet" href="assets/fonts.css" />
+    <link rel="stylesheet" href="assets/tue-base.css" />
+    <script src="assets/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="50.08"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="bg-grid" class="bp-grid clip" data-start="0" data-duration="50.08" data-track-index="0"></div>
+      <div id="grain" class="paper-grain clip" data-layout-ignore data-start="0" data-duration="50.08" data-track-index="1"></div>
+      <img id="ribbon-bg" src="assets/ribbon.svg" alt="" class="clip" data-layout-ignore data-start="0" data-duration="50.08" data-track-index="2" style="position:absolute; top: 940px; left: 0; width: 1080px; opacity: 0.14; pointer-events:none;" />
+      <div id="xhair-1" class="crosshair clip" data-layout-ignore data-start="0" data-duration="50.08" data-track-index="3" style="top: 215px; left: 50px;">+</div>
+      <div id="xhair-2" class="crosshair clip" data-layout-ignore data-start="0" data-duration="50.08" data-track-index="4" style="bottom: 390px; right: 50px;">+</div>
+
+      <div id="header" class="header clip" data-start="0" data-duration="50.08" data-track-index="5">
+        <div class="brand-lockup">
+          <img src="assets/tue-logo.svg" alt="TUE" class="brand-logo" />
+          <div class="wordmark">The Urban Estate</div>
+        </div>
+        <div class="adfree-pill">100% ad-free</div>
+      </div>
+
+      <!-- Frame 1: Hook -->
+      <div id="frame-1" class="frame clip" data-start="0" data-duration="5.3" data-track-index="6">
+        <div class="eyebrow">BUYER DUE DILIGENCE</div>
+        <div class="headline">Don't lock ₹3 Cr on a <span class="hl-italic">glossy brochure</span></div>
+        <div class="data-card">
+          <div class="hero-fig">₹3.0 Cr+</div>
+          <div class="card-explain">Capital at risk without a RERA audit.</div>
+          <div class="card-rows">
+            <div class="card-row"><span class="row-k">Sample Flat</span><span class="row-v">Marketing</span></div>
+            <div class="card-row"><span class="row-k">RERA Filing</span><span class="row-v row-hi">Legal Truth</span></div>
+          </div>
+        </div>
+        <div class="footnote">*Applies to under-construction residential projects under RERA, 2016.</div>
+      </div>
+
+      <!-- Frame 2: 3 RERA Signals -->
+      <div id="frame-2" class="frame clip" data-start="5.3" data-duration="5.5" data-track-index="7" style="opacity: 0;">
+        <div class="eyebrow">INDEPENDENT AUDIT</div>
+        <div class="headline">Check these <span class="hl-italic">3 RERA signals</span> first</div>
+        <div class="data-card">
+          <div class="hero-fig">03</div>
+          <div class="card-explain">Non-negotiable checks before paying token money.</div>
+          <div class="card-rows">
+            <div class="card-row"><span class="row-k">01 · Escrow</span><span class="row-v row-hi">70% Ring-Fenced</span></div>
+            <div class="card-row"><span class="row-k">02 · Litigation</span><span class="row-v">Pending Cases</span></div>
+            <div class="card-row"><span class="row-k">03 · Delivery</span><span class="row-v">Past OC Record</span></div>
+          </div>
+        </div>
+        <div class="footnote">*Source: State RERA public disclosure portals (MahaRERA, K-RERA, UP-RERA).</div>
+      </div>
+
+      <!-- Frame 3: Signal 1 -->
+      <div id="frame-3" class="frame clip" data-start="10.8" data-duration="8.8" data-track-index="8" style="opacity: 0;">
+        <div class="eyebrow">SIGNAL 01 · FUND SAFETY</div>
+        <div class="headline">Is your money in a <span class="hl-italic">RERA escrow?</span></div>
+        <div class="data-card">
+          <div class="hero-fig">70%</div>
+          <div class="card-explain">Of buyer collections must stay in a separate project account.</div>
+          <div class="card-rows">
+            <div class="card-row"><span class="row-k">Allowed Use</span><span class="row-v row-hi">Land &amp; Construction</span></div>
+            <div class="card-row"><span class="row-k">Diversion Risk</span><span class="row-v">Blocked by Law</span></div>
+          </div>
+        </div>
+        <div class="footnote">*Section 4(2)(l)(D) of the RERA Act, 2016 mandates 70% escrow retention.</div>
+      </div>
+
+      <!-- Frame 4: Signal 2 -->
+      <div id="frame-4" class="frame clip" data-start="19.6" data-duration="9.6" data-track-index="9" style="opacity: 0;">
+        <div class="eyebrow">SIGNAL 02 · LEGAL RISK</div>
+        <div class="headline">Audit the <span class="hl-italic">Litigation tab</span></div>
+        <div class="data-card">
+          <div class="hero-fig">00</div>
+          <div class="card-explain">Target unresolved delay orders before booking.</div>
+          <div class="card-rows">
+            <div class="card-row"><span class="row-k">Portal Tab</span><span class="row-v row-hi">Complaints / Orders</span></div>
+            <div class="card-row"><span class="row-k">Red Flag</span><span class="row-v">Repeated Extensions</span></div>
+          </div>
+        </div>
+        <div class="footnote">*Verify both project-level and promoter-level complaints on your State RERA site.</div>
+      </div>
+
+      <!-- Frame 5: Signal 3 -->
+      <div id="frame-5" class="frame clip" data-start="29.2" data-duration="8.4" data-track-index="10" style="opacity: 0;">
+        <div class="eyebrow">SIGNAL 03 · EXECUTION PROOF</div>
+        <div class="headline">Verify past <span class="hl-italic">OC delivery</span></div>
+        <div class="data-card">
+          <div class="hero-fig">2+</div>
+          <div class="card-explain">Completed projects with on-time Occupancy Certificates.</div>
+          <div class="card-rows">
+            <div class="card-row"><span class="row-k">Occupancy Cert.</span><span class="row-v row-hi">Mandatory Proof</span></div>
+            <div class="card-row"><span class="row-k">Brochure Claim</span><span class="row-v">Unverified</span></div>
+          </div>
+        </div>
+        <div class="footnote">*OC = Occupancy Certificate issued by municipal authority upon completion.</div>
+      </div>
+
+      <!-- Frame 6: Outro -->
+      <div id="frame-6" class="frame clip" data-start="37.6" data-duration="12.48" data-track-index="11" style="opacity: 0;">
+        <div class="eyebrow">THE URBAN ESTATE</div>
+        <div class="headline">Clear data beats <span class="hl-italic">sales hype</span></div>
+        <div class="data-card">
+          <div class="hero-fig">100%</div>
+          <div class="card-explain">Independent property research. Clear decisions.</div>
+          <div class="card-rows">
+            <div class="card-row"><span class="row-k">Step 1</span><span class="row-v row-hi">Save This Checklist</span></div>
+            <div class="card-row"><span class="row-k">Step 2</span><span class="row-v">Follow @theurbanestate.co</span></div>
+          </div>
+        </div>
+        <div class="footnote">*Ad-free buyer tools &amp; project audits at theurbanestate.co.</div>
+      </div>
+
+      <div id="captions" class="caption-box clip" data-start="0" data-duration="50.08" data-track-index="12">
+        <div id="caption-pill" class="caption-pill"></div>
+      </div>
+
+      <div id="cta-bar" class="cta-bar clip" data-start="0" data-duration="50.08" data-track-index="13">
+        <span>Verify RERA Before Token</span>
+        <span class="cta-site">theurbanestate.co</span>
+      </div>
+
+      <audio id="vo-audio" src="voiceover.mp3" data-start="0" data-duration="49.68" data-track-index="14" data-volume="1"></audio>
+    </div>
+
+    <script src="timeline.js"></script>
+  </body>
+</html>

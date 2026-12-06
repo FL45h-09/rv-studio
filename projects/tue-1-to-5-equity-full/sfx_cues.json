@@ -1,0 +1,122 @@
+[
+  {
+    "file": "raw/sfx/subdrop.wav",
+    "at": 0.05,
+    "volume": 0.55
+  },
+  {
+    "file": "raw/sfx/whoosh.wav",
+    "at": 6.1,
+    "volume": 0.48
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 8.48,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 10.78,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/chime.wav",
+    "at": 12.6,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 13.5,
+    "volume": 0.48
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 14.5,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 18.0,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/chime.wav",
+    "at": 20.5,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/whoosh.wav",
+    "at": 22.1,
+    "volume": 0.48
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 22.35,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 22.48,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 22.61,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 22.74,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 22.87,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/tick.wav",
+    "at": 23.0,
+    "volume": 0.38
+  },
+  {
+    "file": "raw/sfx/chime.wav",
+    "at": 23.22,
+    "volume": 0.42
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 31.1,
+    "volume": 0.48
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 32.24,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 32.8,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 33.4,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 34.1,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/chime.wav",
+    "at": 37.6,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/whoosh.wav",
+    "at": 38.7,
+    "volume": 0.48
+  }
+]

@@ -1,0 +1,247 @@
+/* TUE — The Urban Estate: Shared Editorial Paper-Grid Design System (tue-brand.json) */
+
+:root {
+  --bg: #f8f7f0;
+  --bg-mid: #ecece8;
+  --bg-vignette: #d8d8da;
+  --surface: #ffffff;
+  --grid: rgba(15, 23, 42, 0.055);
+  --crosshair: #616064;
+  --navy: #0f172a;
+  --muted: #475569;
+  --ghost: rgba(15, 23, 42, 0.35);
+  --blue: #1d4ed8;
+  --green: #047857;
+  --card-bg: #0f172a;
+  --card-text: #f8fafc;
+  --card-muted: #cbd5e1;
+  --card-hi: #7dd3fc;
+  --card-div: rgba(148, 163, 184, 0.25);
+  --font-head: 'Manrope', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 42%, var(--bg) 0%, var(--bg-mid) 62%, var(--bg-vignette) 100%);
+  color: var(--navy);
+  font-family: var(--font-body);
+}
+
+#root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.bp-grid {
+  position: absolute;
+  inset: -72px;
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.paper-grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  pointer-events: none;
+  background-image: radial-gradient(#0f172a 0.7px, transparent 0.7px);
+  background-size: 4px 4px;
+}
+
+.crosshair {
+  position: absolute;
+  font-family: var(--font-body);
+  font-size: 34px;
+  color: var(--crosshair);
+  line-height: 1;
+}
+
+.header {
+  position: absolute;
+  top: 130px;
+  left: 80px;
+  right: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand-logo {
+  width: 42px;
+  height: 50px;
+  color: var(--navy);
+}
+
+.wordmark {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 38px;
+  letter-spacing: -0.02em;
+  color: var(--navy);
+}
+
+.adfree-pill {
+  padding: 10px 24px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 2px solid var(--green);
+  color: var(--green);
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.frame {
+  position: absolute;
+  top: 250px;
+  left: 96px;
+  width: 888px;
+}
+
+.eyebrow {
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.headline {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 90px;
+  line-height: 1.06;
+  letter-spacing: -3px;
+  color: var(--navy);
+}
+
+.hl-italic {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--blue);
+  letter-spacing: -1px;
+}
+
+.data-card {
+  margin-top: 40px;
+  background: var(--card-bg);
+  border-radius: 36px;
+  padding: 44px;
+  box-shadow: 0 40px 80px rgba(15, 23, 42, 0.24);
+  color: var(--card-text);
+}
+
+.hero-fig {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 132px;
+  line-height: 1.0;
+  font-variant-numeric: tabular-nums;
+  color: var(--card-hi);
+}
+
+.card-explain {
+  margin-top: 14px;
+  font-size: 32px;
+  font-weight: 500;
+  color: var(--card-muted);
+  line-height: 1.35;
+}
+
+.card-rows { margin-top: 28px; }
+
+.card-row {
+  padding: 18px 0;
+  border-top: 1px solid var(--card-div);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 32px;
+}
+
+.row-k { color: var(--card-muted); font-weight: 500; }
+.row-v { color: var(--card-text); font-weight: 700; font-family: var(--font-head); }
+.row-hi { color: var(--card-hi); }
+
+.footnote {
+  margin-top: 20px;
+  font-size: 28px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+/* Word-by-word dimmed-to-active captions */
+.caption-box {
+  position: absolute;
+  bottom: 490px;
+  left: 96px;
+  right: 96px;
+  text-align: center;
+}
+
+.caption-pill {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 28px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.10);
+}
+
+.cap-word {
+  font-family: var(--font-head);
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--navy);
+  opacity: 0.35;
+  transform: translateY(4px);
+}
+
+.cap-word.hi {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+.cta-bar {
+  position: absolute;
+  bottom: 280px;
+  left: 80px;
+  right: 80px;
+  background: var(--blue);
+  color: #ffffff;
+  border-radius: 24px;
+  padding: 28px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-head);
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.cta-site {
+  font-family: var(--font-body);
+  font-weight: 500;
+  opacity: 0.92;
+}

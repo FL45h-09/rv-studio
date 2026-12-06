@@ -1,0 +1,312 @@
+/* TUE — The Urban Estate: Motion Graphics Design System (tue-brand.json) */
+
+:root {
+  --bg: #f8f7f0;
+  --bg-mid: #ecece8;
+  --bg-vignette: #d8d8da;
+  --surface: #ffffff;
+  --grid: rgba(15, 23, 42, 0.055);
+  --crosshair: #616064;
+  --navy: #0f172a;
+  --muted: #475569;
+  --blue: #1d4ed8;
+  --green: #047857;
+  --card-bg: #0f172a;
+  --card-text: #f8fafc;
+  --card-muted: #cbd5e1;
+  --card-hi: #7dd3fc;
+  --card-div: rgba(148, 163, 184, 0.25);
+  --font-head: 'Manrope', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 42%, var(--bg) 0%, var(--bg-mid) 62%, var(--bg-vignette) 100%);
+  color: var(--navy);
+  font-family: var(--font-body);
+}
+
+#root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#camera {
+  position: absolute;
+  inset: 0;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.bp-grid {
+  position: absolute;
+  inset: -120px;
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.paper-grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  pointer-events: none;
+  background-image: radial-gradient(#0f172a 0.7px, transparent 0.7px);
+  background-size: 4px 4px;
+}
+
+.crosshair {
+  position: absolute;
+  font-family: var(--font-body);
+  font-size: 34px;
+  color: var(--crosshair);
+  line-height: 1;
+}
+
+/* Header: Logo icon only, safely below 270px IG top no-go zone */
+.header {
+  position: absolute;
+  top: 275px;
+  left: 72px;
+  right: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 20;
+}
+
+.brand-logo {
+  width: 76px;
+  height: 90px;
+  color: var(--navy);
+}
+
+.brief-pill {
+  padding: 10px 24px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 2px solid var(--green);
+  color: var(--green);
+  font-weight: 700;
+  font-size: 28px;
+}
+
+/* Scene Frame: Centered vertically inside IG safe zone (410px - 1340px) */
+.frame {
+  position: absolute;
+  top: 410px;
+  left: 76px;
+  width: 888px;
+}
+
+.eyebrow {
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.headline {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 92px;
+  line-height: 1.06;
+  letter-spacing: -3px;
+  color: var(--navy);
+}
+
+.headline-xl {
+  font-size: 108px;
+  line-height: 1.02;
+}
+
+.hl-italic {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--blue);
+  letter-spacing: -1px;
+}
+
+.hook-pill {
+  display: inline-block;
+  margin-top: 36px;
+  padding: 20px 36px;
+  border-radius: 20px;
+  background: var(--navy);
+  color: #ffffff;
+  font-family: var(--font-head);
+  font-size: 40px;
+  font-weight: 800;
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22);
+}
+
+/* Compact Dark Stat Card */
+.data-card {
+  margin-top: 36px;
+  background: var(--card-bg);
+  border-radius: 32px;
+  padding: 40px;
+  box-shadow: 0 36px 72px rgba(15, 23, 42, 0.24);
+  color: var(--card-text);
+}
+
+.hero-fig {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 128px;
+  line-height: 1.0;
+  font-variant-numeric: tabular-nums;
+  color: var(--card-hi);
+}
+
+.card-explain {
+  margin-top: 12px;
+  font-size: 30px;
+  font-weight: 500;
+  color: var(--card-muted);
+}
+
+/* Animated Bar Chart Archetype */
+.chart-wrap {
+  margin-top: 40px;
+  background: var(--surface);
+  border: 2px solid rgba(15, 23, 42, 0.10);
+  border-radius: 28px;
+  padding: 36px;
+  box-shadow: 0 24px 56px rgba(15, 23, 42, 0.10);
+}
+
+.bar-item { margin-bottom: 28px; }
+.bar-item:last-child { margin-bottom: 0; }
+.bar-meta {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-head);
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.bar-track {
+  width: 100%;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--blue);
+  transform-origin: left center;
+}
+.bar-fill.navy { background: var(--navy); }
+.bar-fill.green { background: var(--green); }
+
+.footnote {
+  margin-top: 20px;
+  font-size: 28px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+/* End-Card Two-Column CTA (matching user screenshot content in TUE Light Editorial style) */
+.end-cta-card {
+  margin-top: 48px;
+  background: var(--card-bg);
+  border-radius: 32px;
+  padding: 44px 36px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  box-shadow: 0 36px 72px rgba(15, 23, 42, 0.24);
+}
+
+.end-col {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.end-divider {
+  width: 2px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.end-icon {
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  color: #ffffff;
+}
+
+.end-title {
+  font-family: var(--font-head);
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.end-sub {
+  margin-top: 6px;
+  font-size: 28px;
+  color: var(--card-muted);
+  line-height: 1.25;
+}
+
+.handle-pill {
+  display: inline-block;
+  margin: 8px 0;
+  padding: 8px 22px;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #ffffff;
+  font-family: var(--font-head);
+  font-size: 30px;
+  font-weight: 700;
+}
+
+/* Kinetic Hero Captions (safely above 335px IG bottom no-go zone & clear of right icons) */
+.caption-box {
+  position: absolute;
+  bottom: 375px;
+  left: 72px;
+  right: 140px;
+  text-align: center;
+  z-index: 25;
+}
+
+.caption-pill {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.12);
+}
+
+.cap-word {
+  font-family: var(--font-head);
+  font-size: 44px;
+  font-weight: 800;
+  color: var(--navy);
+  opacity: 0.35;
+  transform: scale(0.96);
+}

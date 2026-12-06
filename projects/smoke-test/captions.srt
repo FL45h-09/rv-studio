@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:01,900
+Stop scrolling. Here is
+
+2
+00:00:01,900 --> 00:00:04,100
+how motion graphics and
+
+3
+00:00:04,100 --> 00:00:05,400
+AI voice overs work
+
+4
+00:00:05,400 --> 00:00:05,740
+together.

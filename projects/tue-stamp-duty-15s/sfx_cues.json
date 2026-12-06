@@ -1,0 +1,27 @@
+[
+  {
+    "file": "raw/sfx/subdrop.wav",
+    "at": 0.05,
+    "volume": 0.55
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 2.8,
+    "volume": 0.48
+  },
+  {
+    "file": "raw/sfx/whoosh.wav",
+    "at": 6.5,
+    "volume": 0.48
+  },
+  {
+    "file": "raw/sfx/chime.wav",
+    "at": 10.5,
+    "volume": 0.4
+  },
+  {
+    "file": "raw/sfx/pop.wav",
+    "at": 13.5,
+    "volume": 0.48
+  }
+]

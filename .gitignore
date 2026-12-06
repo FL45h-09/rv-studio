@@ -1,10 +1,47 @@
+# Python / uv
 .venv/
-.env
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+
+# Node / HyperFrames / Local toolchains
 node_modules/
 .tools/
-projects/
-*.pyc
-__pycache__/
+.hyperframes/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Generated video projects, exports & intermediate media
+export/*
+!export/.gitkeep
+raw/images/
+raw/stock/
+raw/cutouts/
 raw/manifest.json
-styles/*.analysis.json
-styles/*.keyframe.jpg
+styles/**/*.analysis.json
+styles/**/*.keyframe.jpg
+styles/examples/*.mp4
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

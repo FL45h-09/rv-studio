@@ -1,0 +1,115 @@
+{
+  "brand": "TUE — The Urban Estate",
+  "source_website": "https://theurbanestate.co",
+  "positioning": "Independent property research and buyer tools for home buyers",
+  "tagline": "Independent property research. Clear decisions.",
+  "visual_tone": "Warm editorial paper-grid motion graphics (inspired by styles/exmaple-1..6): warm off-white radial paper canvas with soft edge vignette, faint 72px blueprint grid, bold navy headlines paired with italic blue accents, dashed leader lines, sweeping dark/blue ribbon curves, high-contrast black pill callouts, and a single dark #0F172A data card.",
+  "palette": {
+    "background": "#F8F7F0",
+    "background_mid": "#ECECE8",
+    "background_vignette": "#D8D8DA",
+    "surface": "#FFFFFF",
+    "grid_line": "rgba(15, 23, 42, 0.055)",
+    "crosshair": "#616064",
+    "text_primary": "#0F172A",
+    "text_muted": "#475569",
+    "text_ghost": "rgba(15, 23, 42, 0.35)",
+    "brand_blue": "#1D4ED8",
+    "ribbon_accent": "#1D4ED8",
+    "trust_green": "#047857",
+    "pill_bg": "#0F172A",
+    "pill_text": "#F8FAFC",
+    "card_bg": "#0F172A",
+    "card_text": "#F8FAFC",
+    "card_text_muted": "#CBD5E1",
+    "card_highlight": "#7DD3FC",
+    "card_divider": "rgba(148, 163, 184, 0.25)"
+  },
+  "typography": {
+    "heading": {
+      "font": "'Manrope', system-ui, sans-serif",
+      "weight": 800,
+      "size_px": 96,
+      "line_height": 1.06,
+      "letter_spacing_px": -3
+    },
+    "headline_highlight": {
+      "font": "'DM Sans', system-ui, sans-serif",
+      "style": "italic",
+      "weight": 500,
+      "color": "#1D4ED8"
+    },
+    "eyebrow": {
+      "font": "'DM Sans', system-ui, sans-serif",
+      "weight": 700,
+      "size_px": 28,
+      "letter_spacing_px": 4,
+      "transform": "uppercase",
+      "color": "#475569"
+    },
+    "hero_number": {
+      "font": "'Manrope', system-ui, sans-serif",
+      "weight": 800,
+      "size_px": 136,
+      "numeric": "tabular-nums",
+      "color": "#7DD3FC"
+    },
+    "body": {
+      "font": "'DM Sans', system-ui, sans-serif",
+      "weights": [400, 500, 700],
+      "size_px": 32
+    },
+    "footnote": {
+      "size_px": 24,
+      "color": "#475569"
+    },
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,500&family=Manrope:wght@600;700;800&display=swap"
+  },
+  "layout": {
+    "canvas_px": { "width": 1080, "height": 1920 },
+    "safe_zone_file": "styles/presets/safezone.json",
+    "safe_zone_px": { "top": 270, "left": 72, "right": 110, "bottom": 350 },
+    "grid_cell_px": 72
+  },
+  "components": {
+    "background_canvas": "Radial gradient from #F8F7F0 center to #D8D8DA edges + 72px grid + subtle paper grain",
+    "header": {
+      "logo_svg": "styles/presets/tue-logo.svg",
+      "left": "TUE Logo SVG icon only (52px height, #0F172A) — no text beside logo",
+      "right": "'Research Brief' pill, #047857 green text and 2px green border on #FFFFFF"
+    },
+    "graphic_motifs": [
+      "Architectural '+' crosshairs at grid intersections (#616064)",
+      "Dashed SVG leader curves & dotted circular focus rings (2px dashed #475569)",
+      "Bold sweeping curved ribbon/arc (#1D4ED8 or #0F172A) behind hero elements",
+      "High-contrast #0F172A pill callout boxes for key hook questions",
+      "Editorial micro-barcode & index metadata in corners"
+    ],
+    "data_card": {
+      "background": "#0F172A",
+      "radius_px": 36,
+      "padding_px": 44,
+      "shadow": "0 40px 80px rgba(15, 23, 42, 0.24)",
+      "content": "One large figure (#7DD3FC), one explaining line, up to 4 divided rows"
+    },
+    "captions": "Word-by-word dimmed-to-active reveal (35% opacity -> 100% #0F172A) or crisp white pill with #1D4ED8 italic highlight",
+    "end_cta": {
+      "left": "Bookmark icon + SAVE THIS POST / FOR YOUR NEXT PROPERTY SEARCH.",
+      "right": "Follow-user icon + FOLLOW / @theurbanestate (#1D4ED8 pill) / for more real estate insights."
+    }
+  },
+  "motion": {
+    "frame_duration_s": 3.5,
+    "sequence": [
+      { "time_s": "0.0-0.6", "action": "Paper-grid + crosshairs fade in; headline rises line by line" },
+      { "time_s": "0.6-1.0", "action": "Blue italic highlight & dashed leader line draw in" },
+      { "time_s": "1.0-1.9", "action": "Data card slides up with sweeping ribbon; hero figure counts up" },
+      { "time_s": "1.9-2.8", "action": "Card rows stagger in one at a time" },
+      { "time_s": "2.8-3.5", "action": "CTA bar & word-by-word reveal hold cleanly" }
+    ]
+  },
+  "rules": {
+    "do": ["One idea per frame", "One highlighted phrase per headline", "Footnote conditions on every figure", "Use dashed leader lines, crosshairs, and sweeping curves for editorial motion"],
+    "avoid": ["Sponsored or sales-hype language", "Unsourced statistics", "Text outside the safe zone"]
+  }
+}
